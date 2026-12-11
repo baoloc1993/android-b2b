@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Vòng 11 AC-8 (QC: xoay ngang có dải xám ở mép vùng camera): cho nội dung vẽ tới sát vùng cắt ở cạnh ngắn;
+         AppRoot tô màu primary phía sau thanh tiêu đề và giữ nội dung ngoài vùng cắt bằng inset. -->
+    <style name="Theme.DemoTravel" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_bg</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>
